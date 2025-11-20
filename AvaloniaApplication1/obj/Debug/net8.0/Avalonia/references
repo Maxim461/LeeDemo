@@ -22,6 +22,8 @@ C:\Users\Class_Student\.nuget\packages\avalonia\11.3.9\ref\net8.0\Avalonia.Vulka
 C:\Users\Class_Student\.nuget\packages\avalonia.win32\11.3.9\lib\net8.0\Avalonia.Win32.Automation.dll
 C:\Users\Class_Student\.nuget\packages\avalonia.win32\11.3.9\lib\net8.0\Avalonia.Win32.dll
 C:\Users\Class_Student\.nuget\packages\avalonia.x11\11.3.9\lib\net8.0\Avalonia.X11.dll
+C:\Users\Class_Student\.nuget\packages\documentformat.openxml\3.3.0\lib\net8.0\DocumentFormat.OpenXml.dll
+C:\Users\Class_Student\.nuget\packages\documentformat.openxml.framework\3.3.0\lib\net8.0\DocumentFormat.OpenXml.Framework.dll
 C:\Users\Class_Student\.nuget\packages\harfbuzzsharp\8.3.1.1\lib\net8.0\HarfBuzzSharp.dll
 C:\Users\Class_Student\.nuget\packages\microcom.runtime\0.11.0\lib\net5.0\MicroCom.Runtime.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.13\ref\net8.0\Microsoft.CSharp.dll
@@ -96,6 +98,7 @@ C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.13\ref\net8.0\System
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.13\ref\net8.0\System.IO.FileSystem.Watcher.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.13\ref\net8.0\System.IO.IsolatedStorage.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.13\ref\net8.0\System.IO.MemoryMappedFiles.dll
+C:\Users\Class_Student\.nuget\packages\system.io.packaging\8.0.1\lib\net8.0\System.IO.Packaging.dll
 C:\Users\Class_Student\.nuget\packages\system.io.pipelines\9.0.11\lib\net8.0\System.IO.Pipelines.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.13\ref\net8.0\System.IO.Pipes.AccessControl.dll
 C:\Program Files\dotnet\packs\Microsoft.NETCore.App.Ref\8.0.13\ref\net8.0\System.IO.Pipes.dll

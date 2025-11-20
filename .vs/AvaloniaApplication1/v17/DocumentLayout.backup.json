@@ -1,12 +1,91 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Class_Student\\source\\repos\\AvaloniaApplication1\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5DB11C2A-79E5-4226-8FED-DA47F18FC2D5}|AvaloniaApplication1\\AvaloniaApplication1.csproj|c:\\users\\class_student\\source\\repos\\avaloniaapplication1\\avaloniaapplication1\\context\\forleecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DB11C2A-79E5-4226-8FED-DA47F18FC2D5}|AvaloniaApplication1\\AvaloniaApplication1.csproj|solutionrelative:avaloniaapplication1\\context\\forleecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DB11C2A-79E5-4226-8FED-DA47F18FC2D5}|AvaloniaApplication1\\AvaloniaApplication1.csproj|c:\\users\\class_student\\source\\repos\\avaloniaapplication1\\avaloniaapplication1\\registrationwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DB11C2A-79E5-4226-8FED-DA47F18FC2D5}|AvaloniaApplication1\\AvaloniaApplication1.csproj|solutionrelative:avaloniaapplication1\\registrationwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DB11C2A-79E5-4226-8FED-DA47F18FC2D5}|AvaloniaApplication1\\AvaloniaApplication1.csproj|c:\\users\\class_student\\source\\repos\\avaloniaapplication1\\avaloniaapplication1\\registrationwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{5DB11C2A-79E5-4226-8FED-DA47F18FC2D5}|AvaloniaApplication1\\AvaloniaApplication1.csproj|solutionrelative:avaloniaapplication1\\registrationwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DB11C2A-79E5-4226-8FED-DA47F18FC2D5}|AvaloniaApplication1\\AvaloniaApplication1.csproj|c:\\users\\class_student\\source\\repos\\avaloniaapplication1\\avaloniaapplication1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5DB11C2A-79E5-4226-8FED-DA47F18FC2D5}|AvaloniaApplication1\\AvaloniaApplication1.csproj|solutionrelative:avaloniaapplication1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ForleeContext.cs",
+              "DocumentMoniker": "C:\\Users\\Class_Student\\source\\repos\\AvaloniaApplication1\\AvaloniaApplication1\\Context\\ForleeContext.cs",
+              "RelativeDocumentMoniker": "AvaloniaApplication1\\Context\\ForleeContext.cs",
+              "ToolTip": "C:\\Users\\Class_Student\\source\\repos\\AvaloniaApplication1\\AvaloniaApplication1\\Context\\ForleeContext.cs",
+              "RelativeToolTip": "AvaloniaApplication1\\Context\\ForleeContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T10:26:18.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Class_Student\\source\\repos\\AvaloniaApplication1\\AvaloniaApplication1\\Models\\User.cs",
+              "RelativeDocumentMoniker": "AvaloniaApplication1\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Class_Student\\source\\repos\\AvaloniaApplication1\\AvaloniaApplication1\\Models\\User.cs",
+              "RelativeToolTip": "AvaloniaApplication1\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T10:26:11.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegistrationWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\Class_Student\\source\\repos\\AvaloniaApplication1\\AvaloniaApplication1\\RegistrationWindow.axaml.cs",
+              "RelativeDocumentMoniker": "AvaloniaApplication1\\RegistrationWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\Class_Student\\source\\repos\\AvaloniaApplication1\\AvaloniaApplication1\\RegistrationWindow.axaml.cs",
+              "RelativeToolTip": "AvaloniaApplication1\\RegistrationWindow.axaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAIA2wCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T10:25:55.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RegistrationWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\Class_Student\\source\\repos\\AvaloniaApplication1\\AvaloniaApplication1\\RegistrationWindow.axaml",
+              "RelativeDocumentMoniker": "AvaloniaApplication1\\RegistrationWindow.axaml",
+              "ToolTip": "C:\\Users\\Class_Student\\source\\repos\\AvaloniaApplication1\\AvaloniaApplication1\\RegistrationWindow.axaml",
+              "RelativeToolTip": "AvaloniaApplication1\\RegistrationWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-20T10:25:52.879Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

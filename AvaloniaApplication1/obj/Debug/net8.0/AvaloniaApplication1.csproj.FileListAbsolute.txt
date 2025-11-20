@@ -173,3 +173,7 @@ C:\Users\Class_Student\source\repos\AvaloniaApplication1\AvaloniaApplication1\ob
 C:\Users\Class_Student\source\repos\AvaloniaApplication1\AvaloniaApplication1\obj\Debug\net8.0\AvaloniaApplication1.pdb
 C:\Users\Class_Student\source\repos\AvaloniaApplication1\AvaloniaApplication1\obj\Debug\net8.0\AvaloniaApplication1.genruntimeconfig.cache
 C:\Users\Class_Student\source\repos\AvaloniaApplication1\AvaloniaApplication1\obj\Debug\net8.0\ref\AvaloniaApplication1.dll
+C:\Users\Class_Student\source\repos\AvaloniaApplication1\AvaloniaApplication1\obj\Debug\net8.0\AvaloniaApplication1.sourcelink.json
+C:\Users\Class_Student\source\repos\AvaloniaApplication1\AvaloniaApplication1\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+C:\Users\Class_Student\source\repos\AvaloniaApplication1\AvaloniaApplication1\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+C:\Users\Class_Student\source\repos\AvaloniaApplication1\AvaloniaApplication1\bin\Debug\net8.0\System.IO.Packaging.dll

@@ -32,5 +32,8 @@ build_property.EnableCodeStyleSeverity =
 [C:/Users/Class_Student/source/repos/AvaloniaApplication1/AvaloniaApplication1/App.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
-[C:/Users/Class_Student/source/repos/AvaloniaApplication1/AvaloniaApplication1/MainWindow.axaml]
+[C:/Users/Class_Student/source/repos/AvaloniaApplication1/AvaloniaApplication1/AuthorizationWindow.axaml]
+build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
+
+[C:/Users/Class_Student/source/repos/AvaloniaApplication1/AvaloniaApplication1/RegistrationWindow.axaml]
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
